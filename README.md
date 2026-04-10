@@ -7,7 +7,6 @@ This project, developed as Task 3 for the CodTech IT Solutions internship, is a 
 The frontend is built using React.js and Vite, offering a fast development experience and modular architecture. For the rich text editing interface, Quill.js was integrated to provide formatting tools and intuitive user interaction. Real-time communication is powered by Socket.IO, enabling instant broadcasting of text changes between users.
 
 The backend is implemented using Node.js and Express, with Socket.IO handling WebSocket connections. This setup ensures low-latency updates and efficient data flow. The server listens for text changes and emits updates to all other connected clients, maintaining document consistency across sessions.
-
 ---
 
 ## 🚀 Features
